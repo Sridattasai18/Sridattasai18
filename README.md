@@ -22,7 +22,7 @@ ready for placements and looking for an internship where I can keep building.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sri-datta-sai-vithal-kaligotla-01bb2a321/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Sridattasai18)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FBBC05?style=flat-square&logo=vercel&logoColor=white)](https://proto-folio-three.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-EA4335?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1jkHtdJZHtxrVkahu9jJ9Wnnj2qv-gJ--/view?usp=drive_link)
+[![Resume](https://img.shields.io/badge/Resume-EA4335?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ELrRsE9Ara7A_D-0CiZOwfCc1aoJDbpp/view?usp=sharing)
 [![Email](https://img.shields.io/badge/Email-34A853?style=flat-square&logo=gmail&logoColor=white)](mailto:kaligotlasridattasai18@gmail.com)
 
 ---
